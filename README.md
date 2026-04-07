@@ -42,8 +42,8 @@
 
 - 💬 Discord : `maxsupertech` 
   💬 Discord: `maxsupertech` 
-- 🗺️ Projet actuel : **Équinoxe RP**  
-  🗺️ Current project: **Équinoxe RP**
+- 🗺️ Projet actuel : **Boreal RP**  
+  🗺️ Current project: **Boreal RP**
 
 ---
 
